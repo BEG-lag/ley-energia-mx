@@ -1,8 +1,8 @@
 {
  "id": "lansi",
  "origen": "https://raw.githubusercontent.com/BEG-lag/leyes-mx/main/leyes/lansi.md",
- "sha256": "626ceb9bc1ce8402f51f176e46bb8be26dfe120e15c3b5c5f06c42a366ec9321",
- "extraido": "2026-11-25",
+ "sha256": "35504445bc7454b0054e992c49ef94f80009a856865505208d4ebf340917a215",
+ "extraido": "2026-12-21",
  "fragmentos": [
   {
    "orden": 0,
@@ -386,7 +386,7 @@
    "clave": "36",
    "etiqueta": "Artículo 36",
    "ruta": [
-    "TÍTULO · CUARTO · Ingresos y Presupuesto",
+    "TÍTULO CUARTO · Ingresos y Presupuesto",
     "Capítulo Único"
    ],
    "texto": "La Agencia podrá disponer de los ingresos derivados de los derechos y aprovechamientos que se establezcan por los servicios que correspondan conforme a sus atribuciones para financiar su presupuesto total."
@@ -396,7 +396,7 @@
    "clave": "37",
    "etiqueta": "Artículo 37",
    "ruta": [
-    "TÍTULO · CUARTO · Ingresos y Presupuesto",
+    "TÍTULO CUARTO · Ingresos y Presupuesto",
     "Capítulo Único"
    ],
    "texto": "El fideicomiso público al cual se deberán aportar los remanentes de ingresos propios excedentes que obtenga la Agencia, se sujetará a lo siguiente:\n\nI. Si al finalizar el ejercicio fiscal existiera saldo remanente de ingresos propios excedentes, el Director Ejecutivo de la Agencia instruirá su aportación al fideicomiso público constituido por la Secretaría, en una institución de banca de desarrollo;\n\nII. La Agencia instruirá al fiduciario la aplicación de los recursos de este fideicomiso a la cobertura de gastos necesarios para cumplir con sus funciones en posteriores ejercicios fiscales, respetando los principios a los que hace referencia el artículo 134 de la Constitución Política de los Estados Unidos Mexicanos y estando sujetos a la evaluación y al control de la Auditoría Superior de la Federación y de la Secretaría de la Función Pública;\n\nIII. No podrán acumular recursos superiores al equivalente de tres veces el presupuesto anual de la Agencia, tomando como referencia el presupuesto aprobado para el último ejercicio fiscal. En caso de que existan recursos adicionales, éstos serán transferidos a la Tesorería de la Federación;\n\nIV. Deberá registrarse y renovar anualmente su registro ante la Secretaría de Hacienda y Crédito Público para efectos del seguimiento de los recursos públicos, en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y su Reglamento;\n\nV. La Agencia deberá incluir en los informes trimestrales y en la Cuenta Pública un reporte del cumplimiento de la misión y fines del fideicomiso, así como de los recursos ejercidos para tal efecto; así como poner esta información a disposición del público en general, a través de su respectiva página de Internet, y\n\nVI. Estará sujeto a las obligaciones en materia de transparencia conforme a la ley de la materia."
@@ -406,7 +406,7 @@
    "clave": "38",
    "etiqueta": "Artículo 38",
    "ruta": [
-    "TÍTULO · CUARTO · Ingresos y Presupuesto",
+    "TÍTULO CUARTO · Ingresos y Presupuesto",
     "Capítulo Único"
    ],
    "texto": "La Cámara de Diputados realizará las acciones necesarias para proveer de recursos presupuestarios a la Agencia, con el fin de que pueda llevar a cabo sus funciones. El presupuesto aprobado deberá cubrir los capítulos de servicios personales, materiales y suministros, así como de servicios generales, necesarios para cumplir con sus funciones."

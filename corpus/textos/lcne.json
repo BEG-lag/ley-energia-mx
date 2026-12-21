@@ -1,8 +1,8 @@
 {
  "id": "lcne",
  "origen": "https://raw.githubusercontent.com/BEG-lag/leyes-mx/main/leyes/lcne.md",
- "sha256": "a769834a9c91a5de71d06b5274f1a07fcba37111fc4f25cb799b9542a18bae84",
- "extraido": "2026-11-25",
+ "sha256": "c04246103f6cce669193f67cca9cbcaafe9831b86e175c3160e9b9241d0f441f",
+ "extraido": "2026-12-21",
  "fragmentos": [
   {
    "orden": 0,
@@ -286,7 +286,7 @@
    "clave": "26",
    "etiqueta": "Artículo 26",
    "ruta": [
-    "TÍTULO · CUARTO · PRESUPUESTO",
+    "TÍTULO CUARTO · PRESUPUESTO",
     "Capítulo Único"
    ],
    "texto": "La Cámara de Diputados debe realizar las acciones necesarias para proveer de recursos presupuestarios a la Comisión, con el fin de que pueda llevar a cabo sus funciones. El presupuesto aprobado debe cubrir los capítulos de servicios personales, materiales y suministros, así como de servicios generales, necesarios para cumplir con sus funciones."
@@ -296,7 +296,7 @@
    "clave": "27",
    "etiqueta": "Artículo 27",
    "ruta": [
-    "TÍTULO · CUARTO · PRESUPUESTO",
+    "TÍTULO CUARTO · PRESUPUESTO",
     "Capítulo Único"
    ],
    "texto": "Las personas físicas y morales sujetas, conforme a ésta y otras leyes u ordenamientos legales, a la supervisión o regulación de la Comisión y aquellas que reciban servicios por parte de éstos, deben cubrir los derechos y aprovechamientos correspondientes, en los términos de las disposiciones aplicables."

@@ -1,8 +1,8 @@
 {
  "id": "lse",
  "origen": "https://raw.githubusercontent.com/BEG-lag/leyes-mx/main/leyes/lse.md",
- "sha256": "65f08e9abf260817ee3e2c456ad2b438ae5a3ecf755ffd5a46e9e1f0fd54c135",
- "extraido": "2026-11-25",
+ "sha256": "8d13924d2afed85083bed44b27949d237197ed3b3e704f8c24c0932095f1329e",
+ "extraido": "2026-12-21",
  "fragmentos": [
   {
    "orden": 0,
@@ -536,7 +536,7 @@
    "clave": "44",
    "etiqueta": "Artículo 44",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "La Transportista y la Distribuidora son responsables de la Red Nacional de Transmisión y las Redes Generales de Distribución, respectivamente, y operan sus redes conforme a las instrucciones del CENACE, quien debe priorizar el uso de estas redes para garantizar la Confiabilidad del Sistema Eléctrico Nacional.\n\nPara el mantenimiento de la Red Nacional de Transmisión y de los elementos de las Redes Generales de Distribución que correspondan al Mercado Eléctrico Mayorista, la Transportista y la Distribuidora se deben sujetar a la coordinación y a las instrucciones del CENACE."
@@ -546,7 +546,7 @@
    "clave": "45",
    "etiqueta": "Artículo 45",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "Las condiciones generales para la prestación del Servicio Público de Transmisión y Distribución de Energía Eléctrica que expide la CNE, tienen por objeto determinar los derechos y obligaciones del prestador del servicio y de la persona usuaria, para lo cual deben contener, como mínimo:\n\nI. Las tarifas aplicables;\n\nII. Las características, alcances y modalidades del servicio;\n\nIII. Los criterios, requisitos y publicidad de información para ofrecer el acceso abierto, cuando sea técnicamente factible;\n\nIV. Las condiciones crediticias y de suspensión del servicio;\n\nV. El esquema de penalizaciones y bonificaciones ante el incumplimiento de los compromisos contractuales;\n\nVI. Las condiciones que, en su caso, puedan modificarse de común acuerdo con usuarias específicas, siempre que ello no represente un trato indebidamente discriminatorio y se hagan extensivas a usuarias similares, y\n\nVII. El procedimiento para la atención de quejas.\n\nLa CNE puede establecer y modificar los términos que resulten necesarios a efecto de que las condiciones generales para la prestación de los servicios reflejen los usos comunes en el sector eléctrico a nivel nacional e internacional."
@@ -556,7 +556,7 @@
    "clave": "46",
    "etiqueta": "Artículo 46",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "Las obligaciones en materia de Calidad, Confiabilidad, Continuidad, Accesibilidad, Sostenibilidad, eficiencia y seguridad se establecen en las condiciones generales para la prestación del Servicio Público de Transmisión y Distribución de Energía Eléctrica y las demás disposiciones que al efecto emite la CNE. La Transportista y la Distribuidora no tienen responsabilidad por los costos que ocurren en el Mercado Eléctrico Mayorista como resultado de caso fortuito o fuerza mayor."
@@ -566,7 +566,7 @@
    "clave": "47",
    "etiqueta": "Artículo 47",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "La Transportista y la Distribuidora deben llevar a cabo los proyectos de ampliación y modernización de la Red Nacional de Transmisión y las Redes Generales de Distribución que se incluyan en los programas correspondientes, previa instrucción de la Secretaría."
@@ -576,7 +576,7 @@
    "clave": "48",
    "etiqueta": "Artículo 48",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "La Transportista y la Distribuidora están obligadas a interconectar a sus redes las Centrales Eléctricas cuyos representantes lo soliciten, y a conectar a sus redes los Centros de Carga cuyos representantes lo soliciten, en condiciones no indebidamente discriminatorias, cuando ello sea técnicamente factible.\n\nLa Transportista y la Distribuidora deben interconectar las Centrales Eléctricas y conectar los Centros de Carga en los plazos señalados en este artículo. Estas conexiones o interconexiones se llevan a cabo una vez completadas las obras de conexión, obras de interconexión y obras de refuerzo determinadas por el CENACE, y que dichas instalaciones cumplen con las Normas Oficiales Mexicanas, así como con los estándares y especificaciones aplicables. En caso de que la Transportista o la Distribuidora nieguen o excedan los plazos establecidos para la interconexión o conexión, la CNE debe determinar si existe causa justificada para ello y resolver al respecto.\n\nPara la interconexión de las Centrales Eléctricas y Conexión de los Centros de Carga, el CENACE está obligado, al menos, a:\n\nI. Definir las especificaciones técnicas generales requeridas para realizar las interconexiones y conexiones;\n\nII. Definir las características específicas de la infraestructura requerida para realizar la interconexión o conexión, a solicitud del representante de la Central Eléctrica o del Centro de Carga;\n\nIII. Instruir a la Transportista o a la Distribuidora la celebración del contrato de interconexión o conexión, a solicitud del representante de la Central Eléctrica o del Centro de Carga, una vez definidas las características específicas de la infraestructura requerida o determinada la exención de estas. Las Reglas del Mercado deben especificar los plazos máximos para que el representante solicite la celebración de dicho contrato con base en las características específicas de la infraestructura requerida;\n\nIV. Comprobar que una unidad de inspección, aprobada en los términos que defina la CNE, certifique en los formatos que para tal efecto expida ésta, que la instalación para la interconexión o la conexión cumple con las características específicas de la infraestructura requerida establecidas por el CENACE, las Normas Oficiales Mexicanas aplicables distintas a las referidas en la siguiente fracción y los demás estándares aplicables;\n\nV. Comprobar, cuando se trate de conexiones de instalaciones destinadas al uso de energía eléctrica para servicios en alta tensión y de la prestación de servicios en lugares de concentración pública, que una unidad de inspección, aprobada en los términos que defina la Secretaría, certifique en los formatos que para tal efecto expida ésta, que la instalación en cuestión cumple con las Normas Oficiales Mexicanas aplicables a dichas instalaciones, y\n\nVI. Ordenar a las partes la realización de la interconexión o conexión físicas.\n\nPara la interconexión de las Centrales Eléctricas y Conexión de los Centros de Carga, la Transportista o a la Distribuidora están obligadas a celebrar los contratos de interconexión o conexión, con base en los modelos que emita la CNE, dentro de los diez días hábiles siguientes a la notificación de la orden correspondiente por parte del CENACE, y realizar la interconexión o conexión físicas dentro de las setenta y dos horas siguientes a la notificación de la orden correspondiente del CENACE.\n\nLas Reglas del Mercado establecen los criterios para que el CENACE omita la determinación de las características específicas de la infraestructura requerida, así como para exentar a las Centrales Eléctricas y los Centros de Carga de la certificación a que se refiere la fracción IV de este artículo, entre otros criterios aplicables."
@@ -586,7 +586,7 @@
    "clave": "49",
    "etiqueta": "Artículo 49",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "Para la interconexión de las Centrales Eléctricas y la conexión de los Centros de Carga, el CENACE debe definir la infraestructura requerida, los mecanismos para establecer la prelación de solicitudes y los procedimientos para realizar el análisis conjunto de las solicitudes que afecten una misma región del país utilizando los criterios establecidos en las Reglas de Mercado y demás disposiciones aplicables.\n\nEn ningún caso el permiso de generación se toma como criterio para la prelación de solicitudes de interconexión o conexión, o como requisito para solicitar la determinación de las características específicas de la infraestructura requerida.\n\nEl interesado puede realizar, bajo su propio costo, las obras para instalar la infraestructura requerida, o puede solicitar al CENACE o a la Secretaría que incluyan obras específicas en los programas de ampliación y modernización de la Red Nacional de Transmisión y las Redes Generales de Distribución, siempre que ello contribuya a la Confiabilidad del Sistema Eléctrico Nacional, previa evaluación del CENACE bajo los criterios que para tal efecto emita la CNE.\n\nEl solicitante debe celebrar el contrato de interconexión o conexión a que se refiere la fracción III del artículo anterior en el plazo de diez días hábiles a que se refiere el penúltimo párrafo de dicho artículo. La CNE autoriza los depósitos en garantía y las cuotas periódicas requeridos en el periodo previo a la entrada en operación de la Central Eléctrica o Centro de Carga correspondiente."
@@ -596,7 +596,7 @@
    "clave": "50",
    "etiqueta": "Artículo 50",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "Las Generadoras, Generadoras Exentas, Usuarias Finales y los solicitantes para la interconexión de las Centrales Eléctricas y la conexión de los Centros de Carga pueden optar por agruparse para instalar Sistemas de Almacenamiento de Energía Eléctrica, realizar obras, ampliaciones o modificaciones necesarias para la interconexión o conexión a su costa o hacer aportaciones a la Transportista o la Distribuidora para su realización y beneficiarse de las mismas, bajo los términos, condiciones y metodologías de cálculo que se establecen en los Reglamentos, o bien, que fije la CNE mediante disposiciones administrativas de carácter general, conforme a las bases generales siguientes:\n\nI. El CENACE realiza y valida el cálculo de aportaciones y otros conceptos a que se refiere este artículo, con el apoyo de la Transportista o la Distribuidora en caso de requerirlo;\n\nII. No se deben construir obras, ampliaciones o modificaciones de transmisión y distribución cuando el CENACE, con el visto bueno de la Secretaría determine que se contraponen con las condiciones de eficiencia, Calidad, Confiabilidad, Continuidad, Accesibilidad, seguridad y Sostenibilidad;\n\nIII. Están exentas del pago de aportaciones las obras, ampliaciones y modificaciones requeridas para el Suministro Eléctrico de Usuarias Finales individuales en baja tensión, cuando la distancia entre el poste o registro de red de baja tensión existente más próxima a las instalaciones del interesado sea inferior a doscientos metros, y\n\nIV. No debe haber aportaciones a cargo del interesado cuando la construcción sea a cargo de él mismo, de acuerdo con las especificaciones y normas respectivas."
@@ -606,7 +606,7 @@
    "clave": "51",
    "etiqueta": "Artículo 51",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "El CENACE debe administrar los Derechos Financieros de Transmisión en los términos que establezcan las Reglas del Mercado, mismas que deben establecer el mecanismo para distribuir entre los Participantes del Mercado los ingresos o costos excedentes que resulten de la liquidación de dichos instrumentos."
@@ -616,7 +616,7 @@
    "clave": "52",
    "etiqueta": "Artículo 52",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "La medición de la energía eléctrica, la potencia, los Servicios Conexos y otros Productos Asociados entregados y recibidos por las Centrales Eléctricas y Centros de Carga que están representados por Generadoras o por Usuarios Calificados Participantes del Mercado se rige por las Reglas del Mercado. La medición de las demás Centrales Eléctricas y Centros de Carga se rige por las condiciones generales para la prestación del Servicio Público de Transmisión y Distribución de Energía Eléctrica que al efecto emite la CNE o, en su defecto, por las Reglas del Mercado.\n\nLa medición de la energía eléctrica, la potencia, los Servicios Conexos y otros Productos Asociados de los Servicios Conexos entregados y recibidos en los demás puntos del Sistema Eléctrico Nacional se rige por las Reglas del Mercado.\n\nLa Transportista y la Distribuidora están obligadas a compartir los datos de medición de las Centrales Eléctricas y los Centros de Carga con sus permisionarios, sus representantes del Mercado y los Usuarios Calificados Participantes del Mercado.\n\nAsí mismo, la Transportista y la Distribuidora, a solicitud del Centro de Carga, la Generadora o de su representante en el Mercado, deben permitir el acceso local y, en su caso, la extracción continua de los datos provenientes de los sistemas de medición."
@@ -626,7 +626,7 @@
    "clave": "53",
    "etiqueta": "Artículo 53",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "La Transportista y la Distribuidora celebran y actualizan los convenios con el CENACE, que rigen la prestación y facturación de los servicios de transmisión y distribución, con base en los modelos de contrato autorizados por la CNE a propuesta del CENACE."
@@ -636,7 +636,7 @@
    "clave": "54",
    "etiqueta": "Artículo 54",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "La Transportista y la Distribuidora pueden ejecutar en las calles, calzadas, jardines, plazas y demás lugares públicos, los trabajos necesarios para la instalación, mantenimiento y retiro de líneas aéreas y subterráneas y equipo destinado al servicio. Dichos trabajos deben realizarse con las medidas de seguridad apropiadas y en forma tal que no se impida, a menos que sea inevitable, el uso público de los lugares mencionados. Al término de dichas obras, la Transportista o la Distribuidora, según corresponda, debe hacer las reparaciones correspondientes."
@@ -646,7 +646,7 @@
    "clave": "55",
    "etiqueta": "Artículo 55",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "Corresponde a la Usuaria Final realizar a su costa y bajo su responsabilidad, las obras e instalaciones destinadas al uso de la energía eléctrica, mismas que deben satisfacer los requisitos técnicos y de seguridad que fijen las Normas Oficiales Mexicanas. Los productos, dispositivos, equipos, maquinaria, instrumentos o sistemas que utilicen para su funcionamiento y operación de la energía eléctrica, quedan sujetos al cumplimiento de las Normas Oficiales Mexicanas."
@@ -656,7 +656,7 @@
    "clave": "56",
    "etiqueta": "Artículo 56",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "La Transportista y la Distribuidora sólo pueden suspender el servicio a las Usuarias Finales en los casos siguientes:\n\nI. Por caso fortuito o fuerza mayor;\n\nII. Por mantenimiento programado en las instalaciones, siempre que se haya notificado con anterioridad a la Usuaria Final o su representante;\n\nIII. Por incumplimiento de las obligaciones de pago o de garantía de un Usuario Calificado Participante del Mercado frente al CENACE, en cuyo caso el CENACE debe emitir la instrucción respectiva;\n\nIV. Por incumplimiento de las obligaciones de pago oportuno por el servicio prestado, en cuyo caso la Suministradora que representa al Centro de Carga debe emitir la instrucción respectiva;\n\nV. Por terminación del contrato de Participante del Mercado o del contrato de Suministro, en cuyo caso el CENACE o la Suministradora que representa al Centro de Carga, respectivamente, debe emitir la instrucción;\n\nVI. Por realizar actividades o incurrir en omisiones que impidan el funcionamiento adecuado de las redes, que alteren o impidan el funcionamiento normal de los instrumentos de control o de medición, o que posibiliten el consumo de energía eléctrica sin su registro en el sistema de medición;\n\nVII. Por incumplimiento de las Normas Oficiales Mexicanas, o mala operación o fallas en las instalaciones de la Usuaria Final;\n\nVIII. Por el uso de energía eléctrica en contravención a lo establecido en las Reglas de Mercado o en las condiciones generales para la prestación del Suministro Eléctrico, según corresponda, y\n\nIX. Por incumplimiento de las obligaciones contractuales cuando en el contrato se estipule que tal incumplimiento implica la suspensión del servicio.\n\nEn los casos antes señalados, la Transportista y la Distribuidora pueden proceder a la suspensión del servicio, sin requerirse al efecto, la intervención previa de autoridad alguna, y sólo deben restaurar el servicio cuando se subsanen las causas que originaron la suspensión.\n\nEn caso de una suspensión de servicio que posteriormente se determine improcedente, las responsabilidades que deriven corresponden al CENACE o a la Suministradora que en su caso emita la instrucción, siempre y cuando la Transportista o la Distribuidora la haya ejecutado correctamente.\n\nEn caso de que la Transportista o la Distribuidora no ejecute la suspensión en un periodo de 24 horas siguientes a la recepción de la instrucción del CENACE o la Suministradora, el consumo que corresponde al periodo subsecuente se debe cargar a la Transportista o la Distribuidora.\n\nEn el caso de las instalaciones que estén conectadas a la Red Nacional de Transmisión o las Redes Generales de Distribución sin que exista un contrato de Suministro, la Transportista o la Distribuidora deben desconectarlas de estas, sin perjuicio de las sanciones a las que hayan incurrido las Usuarias Finales."
@@ -666,7 +666,7 @@
    "clave": "57",
    "etiqueta": "Artículo 57",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "El Servicio Público de Transmisión y Distribución de Energía Eléctrica es un área estratégica exclusiva del Estado, por lo que tiene preferencia sobre cualquier otra actividad que implique el aprovechamiento de la superficie y del subsuelo de los terrenos afectos a aquéllas. Para todos los efectos legales, el Servicio Público de Transmisión y Distribución de Energía Eléctrica es de utilidad pública. Están sujetos a servidumbre legal los predios necesarios para la instalación de la Red Nacional de Transmisión y las Redes Generales de Distribución."
@@ -676,7 +676,7 @@
    "clave": "58",
    "etiqueta": "Artículo 58",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "El transporte de energía eléctrica a través de Redes Particulares se sujeta a las disposiciones administrativas de carácter general que al efecto emite la CNE. El artículo 8 de la presente Ley no es aplicable a las Redes Particulares.\n\nLos permisos de generación comprenden el financiamiento, instalación, mantenimiento, gestión, operación, ampliación, modernización, vigilancia y conservación de las Redes Particulares que resulten necesarias para entregar la producción de las Centrales Eléctricas a la Red Nacional de Transmisión o las Redes Generales de Distribución, o para fines de autoconsumo. Las Redes Particulares no forman parte de la Red Nacional de Transmisión o las Redes Generales de Distribución y se sujetan al régimen jurídico aplicable a la Central Eléctrica a la que pertenezcan."
@@ -686,7 +686,7 @@
    "clave": "59",
    "etiqueta": "Artículo 59",
    "ruta": [
-    "TÍTULO · CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
+    "TÍTULO CUARTO · DE LA TRANSMISIÓN Y DISTRIBUCIÓN DE ENERGÍA ELÉCTRICA",
     "Capítulo Único · De la Transmisión y Distribución de Energía Eléctrica"
    ],
    "texto": "Previo acuerdo entre las partes interesadas, la no objeción del CENACE y la determinación favorable de la Secretaría, la Transportista y la Distribuidora pueden pactar la adquisición de las Redes Particulares, para que se integren a la Red Nacional de Transmisión y las Redes Generales de Distribución, según corresponda. En su defecto, y previa solicitud del propietario y la no objeción del CENACE, la Secretaría puede determinar que una Red Particular se ceda a título gratuito a la Transportista o la Distribuidora. Para efectos de lo anterior, el CENACE debe verificar la conveniencia técnica de la integración de dichas redes, y la CNE debe verificar que fortalezca la Confiabilidad del Sistema Eléctrico Nacional."

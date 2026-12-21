@@ -1,8 +1,8 @@
 {
  "id": "lgeo",
  "origen": "https://raw.githubusercontent.com/BEG-lag/leyes-mx/main/leyes/lgeo.md",
- "sha256": "eebd447fe570940d966791e6a81eeb7efa472e91f1f576e1651afdb256d70552",
- "extraido": "2026-11-25",
+ "sha256": "196a684854c862d78a3df54cde2a899ef4e4ab28bf44b5cb34cc7756cfb13ebd",
+ "extraido": "2026-12-21",
  "fragmentos": [
   {
    "orden": 0,
@@ -667,7 +667,7 @@
    "clave": "63",
    "etiqueta": "Artículo 63",
    "ruta": [
-    "TÍTULO · CUARTO · INFRACCIONES, SANCIONES Y RECURSOS",
+    "TÍTULO CUARTO · INFRACCIONES, SANCIONES Y RECURSOS",
     "Capítulo Único"
    ],
    "texto": "Las infracciones a esta Ley y a sus disposiciones reglamentarias deben ser sancionadas con amonestaciones, multas de cinco mil a cuarenta y cinco mil veces el valor de la Unidad de Medida y Actualización vigente, suspensión temporal de actividades o revocación de Permiso de Exploración, Concesión o Permiso para Usos Diversos de que se trate, a juicio de la Secretaría, tomando en cuenta la importancia de la falta y la extensión del Área Geotérmica permisionada o concesionada, según sea el caso.\n\nPara la imposición de las sanciones previstas en esta Ley, la Secretaría deberá fundar y motivar su resolución considerando:\n\nI. Los daños que se hubieren producido o puedan producirse;\n\nII. El carácter intencional o no de la acción u omisión constitutiva de la infracción;\n\nIII. La gravedad de la infracción, y\n\nIV. La reincidencia del infractor.\n\nPara la aplicación de las sanciones se estará a lo dispuesto en la Ley Federal de Procedimiento Administrativo.\n\nSin perjuicio de lo anterior, quien realice actividades de Exploración o Explotación de Áreas Geotérmicas del territorio nacional, sin contar con el Permiso de Exploración, Concesión o Permiso para Usos Diversos correspondiente, pierde en beneficio de la Nación, los bienes, instalaciones y equipos empleados para realizar dichas actividades, sin que medie indemnización alguna."
@@ -677,7 +677,7 @@
    "clave": "64",
    "etiqueta": "Artículo 64",
    "ruta": [
-    "TÍTULO · CUARTO · INFRACCIONES, SANCIONES Y RECURSOS",
+    "TÍTULO CUARTO · INFRACCIONES, SANCIONES Y RECURSOS",
     "Capítulo Único"
    ],
    "texto": "En caso de reincidencia, se puede imponer una multa de hasta tres veces, la anteriormente impuesta. Se considera persona reincidente al que habiendo incurrido en una infracción que haya sido sancionada en términos de la presente Ley, cometa otra del mismo tipo o naturaleza."
@@ -687,7 +687,7 @@
    "clave": "65",
    "etiqueta": "Artículo 65",
    "ruta": [
-    "TÍTULO · CUARTO · INFRACCIONES, SANCIONES Y RECURSOS",
+    "TÍTULO CUARTO · INFRACCIONES, SANCIONES Y RECURSOS",
     "Capítulo Único"
    ],
    "texto": "Las sanciones previstas en la presente Ley se imponen sin perjuicio de la responsabilidad civil, penal o administrativa que resulte y, en su caso, de la revocación del Permiso de Exploración, Concesión o Permiso para Usos Diversos correspondiente. Asimismo, la imposición de dichas sanciones no implica, por sí misma, responsabilidad administrativa, civil o penal de los servidores públicos."
@@ -697,7 +697,7 @@
    "clave": "66",
    "etiqueta": "Artículo 66",
    "ruta": [
-    "TÍTULO · CUARTO · INFRACCIONES, SANCIONES Y RECURSOS",
+    "TÍTULO CUARTO · INFRACCIONES, SANCIONES Y RECURSOS",
     "Capítulo Único"
    ],
    "texto": "Las resoluciones que dicte la Secretaría con motivo de la aplicación de las disposiciones de la presente Ley y su Reglamento, pueden ser recurridas de conformidad con lo dispuesto en la Ley Federal de Procedimiento Administrativo."
