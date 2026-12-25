@@ -160,8 +160,9 @@ texto oficial.
 
 - Es un corpus curado, no toda la regulación energética de México: no incluye NOM, manuales del
   mercado del CENACE ni regulación de la CRE o la CNH distinta de la A/113/2024.
-- El filtro de fecha elige qué documentos estaban vigentes, pero cada texto es la versión al corte.
-  En leyes reformadas después de publicarse (por ejemplo, la LIH) no se reconstruye la redacción
+- El filtro de fecha elige qué documentos estaban vigentes y deja fuera lo que les agregaron decretos
+  posteriores (sus transitorios, anexos y sentencias), pero el texto de cada artículo es la versión
+  al corte. En leyes reformadas después de publicarse (por ejemplo, la LIH) no se reconstruye la redacción
   histórica de cada artículo.
 - Las notas del DOF se extraen del HTML; las tablas e imágenes de los anexos pueden quedar
   incompletas.

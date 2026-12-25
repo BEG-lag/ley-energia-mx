@@ -157,9 +157,10 @@ official text changed.
 
 - It is a curated corpus, not all of Mexico's energy regulation: no NOMs, CENACE market manuals or
   CRE/CNH regulation other than A/113/2024.
-- The date filter selects which documents were in force on a date, but each text is the version as
-  of the cutoff. For laws reformed after publication (for example, the LIH), the historical wording
-  of each article is not reconstructed.
+- The date filter selects which documents were in force on a date and leaves out what later decrees
+  added to them (their transitory articles, annexes and rulings), but the text of each article is
+  the version as of the cutoff. For laws reformed after publication (for example, the LIH), the
+  historical wording of each article is not reconstructed.
 - DOF notes are extracted from HTML; tables and images in annexes may be incomplete.
 - The embedding model is small and general-purpose. On this evaluation set the lexical, exact-article
   and named-document signals carry most of the work; the vectors help with paraphrased questions.

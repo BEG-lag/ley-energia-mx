@@ -65,7 +65,7 @@ def exportar(b: Buscador) -> dict[str, int]:
     palabras: dict[str, str] = {}
     longitudes: list[int] = []
     filas = b.con.execute(
-        "SELECT f.id, f.doc_id, f.orden, f.clave, f.etiqueta, f.ruta, f.texto, d.titulo, "
+        "SELECT f.id, f.doc_id, f.orden, f.clave, f.etiqueta, f.ruta, f.desde, f.texto, d.titulo, "
         "d.abreviatura FROM fragmentos f JOIN documentos d ON d.id = f.doc_id "
         "ORDER BY f.doc_id, f.orden"
     ).fetchall()
@@ -79,6 +79,8 @@ def exportar(b: Buscador) -> dict[str, int]:
                 "c": r["clave"],
                 "e": r["etiqueta"],
                 "x": r["texto"][:EXTRACTO],
+                # Decretos y anexos posteriores a la norma: desde cuándo rigen.
+                **({"v": r["desde"]} if r["desde"] else {}),
             }
         )
         por_doc.setdefault(r["doc_id"], []).append(

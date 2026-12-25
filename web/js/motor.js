@@ -170,6 +170,8 @@
         if (filtros.fecha) return vigenteEn(d, filtros.fecha);
         return filtros.abrogados || !d.abrogada_desde || nombrados.includes(id);
       };
+      // Lo que un decreto agregó después a una norma (f.v: desde cuándo rige) tampoco cuenta.
+      const visible = (f) => permitido(f.d) && !(filtros.fecha && f.v && f.v > filtros.fecha);
       const k1 = 1.2, b = 0.75;
       const puntos = new Map();
       for (const r of raicesConsulta(q, ix)) {
@@ -179,7 +181,7 @@
         const idf = Math.log(1 + (ix.N - df + 0.5) / (df + 0.5));
         for (let i = 0; i < post.length; i += 2) {
           const fid = post[i], tf = post[i + 1];
-          if (!permitido(ix.fragmentos[fid].d)) continue;
+          if (!visible(ix.fragmentos[fid])) continue;
           const len = ix.longitudes[fid];
           const s = idf * (tf * (k1 + 1)) / (tf + k1 * (1 - b + b * len / ix.prom));
           puntos.set(fid, (puntos.get(fid) || 0) + s);
@@ -193,7 +195,7 @@
         const prio = new Map(nombrados.map((d, i) => [d, i]));
         senales.articulo = ix.fragmentos
           .map((f, i) => [f, i])
-          .filter(([f]) => f.c && claves.includes(f.c) && permitido(f.d) && (!nombrados.length || nombrados.includes(f.d)))
+          .filter(([f]) => f.c && claves.includes(f.c) && visible(f) && (!nombrados.length || nombrados.includes(f.d)))
           .sort((a, c) => (prio.get(a[0].d) ?? 99) - (prio.get(c[0].d) ?? 99) || (posicion.get(a[1]) ?? 1e6) - (posicion.get(c[1]) ?? 1e6) || a[1] - c[1])
           .map(([, i]) => i);
       }
@@ -201,7 +203,7 @@
       if (nom.length) {
         const ranking = lexica.filter((fid) => nom.includes(ix.fragmentos[fid].d));
         if (ranking.length < 50) {
-          ix.fragmentos.forEach((f, i) => { if (nom.includes(f.d) && ranking.length < 100 && !ranking.includes(i)) ranking.push(i); });
+          ix.fragmentos.forEach((f, i) => { if (nom.includes(f.d) && visible(f) && ranking.length < 100 && !ranking.includes(i)) ranking.push(i); });
         }
         senales.documento = ranking;
       }

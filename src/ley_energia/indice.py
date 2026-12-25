@@ -16,6 +16,9 @@ from . import corpus, embeddings, texto
 from .config import MODELO_EMBEDDINGS, RUTA_INDICE
 from .fuentes import Manifiesto
 
+# Sube cuando cambian las tablas: un índice viejo se rechaza con instrucciones, no a medias.
+VERSION_ESQUEMA = "2"
+
 ESQUEMA = """
 CREATE TABLE meta (clave TEXT PRIMARY KEY, valor TEXT NOT NULL);
 CREATE TABLE documentos (
@@ -44,6 +47,7 @@ CREATE TABLE fragmentos (
     clave TEXT,
     etiqueta TEXT NOT NULL,
     ruta TEXT NOT NULL,            -- JSON
+    desde TEXT,                    -- decretos y anexos posteriores: desde cuándo rigen
     texto TEXT NOT NULL,
     vector BLOB
 );
@@ -106,8 +110,8 @@ def construir(
             fid = siguiente
             siguiente += 1
             con.execute(
-                "INSERT INTO fragmentos (id, doc_id, orden, clave, etiqueta, ruta, texto) "
-                "VALUES (?,?,?,?,?,?,?)",
+                "INSERT INTO fragmentos (id, doc_id, orden, clave, etiqueta, ruta, desde, texto) "
+                "VALUES (?,?,?,?,?,?,?,?)",
                 (
                     fid,
                     doc.id,
@@ -115,6 +119,7 @@ def construir(
                     f["clave"],
                     f["etiqueta"],
                     json.dumps(f["ruta"], ensure_ascii=False),
+                    f.get("desde"),
                     f["texto"],
                 ),
             )
@@ -145,7 +150,7 @@ def construir(
         "documentos": str(len(manifiesto.documentos)),
         "fragmentos": str(len(filas)),
         "modelo": MODELO_EMBEDDINGS if con_vectores else "",
-        "version": "1",
+        "version": VERSION_ESQUEMA,
     }
     con.executemany("INSERT INTO meta VALUES (?,?)", meta.items())
     con.commit()
@@ -161,4 +166,10 @@ def abrir(ruta: Path = RUTA_INDICE) -> sqlite3.Connection:
     uri = f"{ruta.resolve().as_uri()}?mode=ro"
     con = sqlite3.connect(uri, uri=True, check_same_thread=False)
     con.row_factory = sqlite3.Row
+    fila = con.execute("SELECT valor FROM meta WHERE clave = 'version'").fetchone()
+    if fila is None or fila["valor"] != VERSION_ESQUEMA:
+        con.close()
+        raise FileNotFoundError(
+            f"el índice {ruta} es de una versión anterior; corre `uv run ley-energia indexar`"
+        )
     return con

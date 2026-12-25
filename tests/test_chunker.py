@@ -1,4 +1,6 @@
-from ley_energia.chunker import trocear_markdown, trocear_texto
+import pytest
+
+from ley_energia.chunker import _vigor, trocear_markdown, trocear_texto
 
 MD = """---
 title: Ley de Prueba
@@ -176,3 +178,51 @@ def test_indice_al_inicio_se_descarta() -> None:
     )
     frs = trocear_texto(texto)
     assert [f.clave for f in frs if f.clave] == ["1.1", "1.2", "1.3"]
+
+
+def test_decreto_posterior_dice_desde_cuando_rige() -> None:
+    frs = trocear_markdown(MD_DECRETOS)
+    desde = {f.clave or f.etiqueta[:30]: f.desde for f in frs}
+    # La norma y los transitorios con que se expidió no llevan fecha propia.
+    assert desde["1"] is None
+    assert desde["transitorio segundo"] is None
+    assert desde["transitorio primero (decreto de expedicion)"] is None
+    # Publicado el 9 y en vigor "al día siguiente"; el encabezado del decreto también la lleva.
+    assert desde["transitorio primero (dof 2021-03-09)"] == "2021-03-10"
+    assert desde["DECRETO por el que se reforman"] == "2021-03-10"
+    # Los resolutivos no traen fecha: no pueden ser anteriores al decreto que los precede.
+    assert desde["PUNTOS RESOLUTIVOS de la sente"] == "2021-03-09"
+    assert "bloque" not in frs[0].a_dict() and "desde" not in frs[0].a_dict()
+
+
+@pytest.mark.parametrize(
+    ("transitorio", "desde"),
+    [
+        (
+            "Primero. Entrará en vigor el día siguiente al de su publicación en el DOF.",
+            "2019-12-10",
+        ),
+        (
+            "Primero.- La presente Ley entra en vigor al día siguiente de su\npublicación.",
+            "2019-12-10",
+        ),
+        ("Primero. El presente Decreto entrará en vigor el 1 de enero de 2020.", "2020-01-01"),
+        (
+            "Único. Entrará en vigor conforme a lo siguiente: I. El Artículo Primero...",
+            "2019-12-09",
+        ),
+    ],
+)
+def test_entrada_en_vigor_del_decreto(transitorio: str, desde: str) -> None:
+    assert _vigor("2019-12-09", transitorio) == desde
+
+
+def test_la_fecha_del_decreto_no_es_la_de_la_ley_que_reforma() -> None:
+    md = MD_DECRETOS.replace(
+        "de la Ley de Prueba.\n\n*Publicado",
+        "de la Ley de Prueba, publicada en el Diario Oficial de la Federación el 11 de agosto de "
+        "2014.\n\n*Publicado",
+    )
+    assert md != MD_DECRETOS
+    claves = [f.clave for f in trocear_markdown(md)]
+    assert "transitorio primero (dof 2021-03-09)" in claves

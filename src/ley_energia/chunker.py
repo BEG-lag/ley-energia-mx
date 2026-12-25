@@ -7,6 +7,7 @@ sin perder la clave del artículo.
 
 from __future__ import annotations
 
+import datetime as dt
 import re
 from dataclasses import asdict, dataclass, field
 
@@ -21,10 +22,18 @@ class Fragmento:
     clave: str | None  # "20", "20 bis", "1.1", "transitorio primero"; None en preámbulos
     etiqueta: str  # "Artículo 20", "Disposición 1.1", "Transitorio primero"
     ruta: list[str] = field(default_factory=list)
+    # Sólo en decretos de reforma, sentencias y anexos posteriores: desde cuándo rigen. None
+    # significa que el fragmento es de la norma misma y vale su vigencia.
+    desde: str | None = None
     texto: str = ""
+    bloque: int = 0  # instrumento posterior al que pertenece (0: la norma); no se guarda
 
     def a_dict(self) -> dict[str, object]:
-        return asdict(self)
+        datos = asdict(self)
+        del datos["bloque"]
+        if self.desde is None:
+            del datos["desde"]
+        return datos
 
 
 # ---------------------------------------------------------------------------
@@ -57,7 +66,12 @@ def _partir(texto: str, limite: int = MAX_CARACTERES) -> list[str]:
 
 
 def _emitir(
-    salida: list[Fragmento], clave: str | None, etiqueta: str, ruta: list[str], texto: str
+    salida: list[Fragmento],
+    clave: str | None,
+    etiqueta: str,
+    ruta: list[str],
+    texto: str,
+    bloque: int = 0,
 ) -> None:
     texto = texto.strip()
     if not texto:
@@ -65,7 +79,7 @@ def _emitir(
     partes = _partir(texto)
     for i, parte in enumerate(partes, 1):
         etq = etiqueta if len(partes) == 1 else f"{etiqueta} (parte {i} de {len(partes)})"
-        salida.append(Fragmento(len(salida), clave, etq, list(ruta), parte))
+        salida.append(Fragmento(len(salida), clave, etq, list(ruta), texto=parte, bloque=bloque))
 
 
 def _ordinal(texto: str) -> str:
@@ -123,17 +137,30 @@ class _Transitorios:
         self.tipo = "norma"
         self.activo = False
         self.unidades = 0
+        self.publicada = False  # la fecha salió de la línea "Publicado en el DOF el..."
+        self.fechas: dict[int, str] = {}  # bloque de decreto: fecha en que se conoció
+
+    @property
+    def bloque(self) -> int:
+        """Número del instrumento posterior en curso; 0 si seguimos en la norma."""
+        return self.n if self.tipo == "decreto" else 0
 
     def abrir(self) -> None:
         self.n, self.contexto, self.fecha, self.tipo = 0, "Transitorios", None, "norma"
         self.activo, self.unidades = True, 0
+        self.publicada, self.fechas = False, {}
 
     def decreto(self, encabezado: str) -> None:
         self.n += 1
         self.contexto = encabezado.strip("*# ").strip()[:160]
-        self.fecha = fecha_en(encabezado)
+        # Una fecha larga en el encabezado suele ser de otra norma ("se reforma la Ley X, publicada
+        # el 11 de agosto de 2014"): la del decreto es la de su línea "Publicado en el DOF".
+        self.fecha = fecha_en(encabezado) if _FECHA_DOF.search(encabezado) else None
         self.tipo = "decreto"
         self.activo, self.unidades = False, 0
+        self.publicada = False
+        if self.fecha:
+            self.fechas[self.n] = self.fecha
 
     def seccion(self, encabezado: str) -> None:
         """'ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA': sólo un separador."""
@@ -147,13 +174,25 @@ class _Transitorios:
             self.n += 1
             if self.tipo == "norma":
                 self.contexto, self.tipo = "Transitorios del decreto de expedición", "expedicion"
+            elif self.fecha:
+                self.fechas[self.n] = self.fecha
         self.activo, self.unidades = True, 0
 
     def mirar(self, linea: str) -> None:
         """'Publicado en el Diario Oficial de la Federación el 9 de marzo de 2021'."""
         limpia = linea.strip("*_ ").strip()
-        if self.n > 0 and not self.activo and not self.fecha and limpia.startswith("Publicad"):
-            self.fecha = fecha_en(limpia)
+        if self.n == 0 or self.activo or self.publicada:
+            return
+        if limpia.startswith("Publicad"):
+            fecha = fecha_en(limpia)
+            if fecha:
+                self.fecha, self.publicada = fecha, True
+                self.fechas[self.n] = fecha
+        elif limpia.startswith("Notificad") and self.n not in self.fechas:
+            # Resolutivos de la SCJN que se notificaron al Congreso antes de publicarse.
+            fecha = fecha_en(limpia)
+            if fecha:
+                self.fechas[self.n] = fecha
 
     def unidad(self, ordinal: str) -> tuple[str, str]:
         self.unidades += 1
@@ -166,6 +205,52 @@ class _Transitorios:
         if self.tipo == "expedicion":
             return f"{clave} (decreto de expedicion)", f"{etiqueta} del decreto de expedición"
         return f"{clave} (bloque {self.n})", f"{etiqueta} (bloque {self.n})"
+
+
+_DIA_SIGUIENTE = re.compile(
+    r"entrar?[áa]? en vigor (?:el|al) d[íi]a siguiente (?:al )?de su publicaci[óo]n", re.IGNORECASE
+)
+_DIA_FIJO = re.compile(
+    r"entrar?[áa]? en vigor el (?:d[íi]a )?(\d{1,2} de [a-záéíóú]+ de \d{4})", re.IGNORECASE
+)
+
+
+def _vigor(publicado: str, transitorio: str) -> str:
+    """Entrada en vigor según el primer transitorio del decreto.
+
+    Sólo entiende las dos fórmulas usuales; con cualquier otra (vigencia escalonada, por ejemplo)
+    se queda con la publicación, que es lo más temprano que el decreto pudo existir.
+    """
+    plano = " ".join(transitorio.split())
+    if _DIA_SIGUIENTE.search(plano):
+        return (dt.date.fromisoformat(publicado) + dt.timedelta(days=1)).isoformat()
+    m = _DIA_FIJO.search(plano)
+    fijo = fecha_en(m.group(1)) if m else None
+    return max(publicado, fijo) if fijo else publicado
+
+
+def _fechar(fragmentos: list[Fragmento], fechas: dict[int, str]) -> None:
+    """Anota desde cuándo rige cada fragmento que no es de la norma original.
+
+    Los instrumentos posteriores vienen en orden de publicación: el que no trae fecha propia toma
+    la del anterior y, si no hay, la del siguiente.
+    """
+    bloques: dict[int, list[Fragmento]] = {}
+    for f in fragmentos:
+        if f.bloque:
+            bloques.setdefault(f.bloque, []).append(f)
+    for n, suyos in bloques.items():
+        antes = [k for k in fechas if k <= n]
+        despues = [k for k in fechas if k > n]
+        if not antes and not despues:
+            continue
+        publicado = fechas[max(antes)] if antes else fechas[min(despues)]
+        primero = next(
+            (f for f in suyos if re.match(r"transitorio (?:primero|unico)\b", f.clave or "")), None
+        )
+        desde = _vigor(publicado, primero.texto) if primero else publicado
+        for f in suyos:
+            f.desde = desde
 
 
 _PARTE = re.compile(r" \(parte \d+ de \d+\)$")
@@ -248,7 +333,8 @@ def trocear_markdown(md: str) -> list[Fragmento]:
             # "## TÍTULO · CUARTO" seguido de "DE LA TRANSMISIÓN...": es el rubro, no un fragmento.
             ruta[nivel_encabezado] = f"{ruta[nivel_encabezado]} · {contenido}"
         else:
-            _emitir(salida, clave, etiqueta, ruta_actual(), contenido)
+            bloque = tr.bloque if en_transitorios else 0
+            _emitir(salida, clave, etiqueta, ruta_actual(), contenido, bloque)
         buffer = []
         nivel_encabezado = None
 
@@ -305,6 +391,7 @@ def trocear_markdown(md: str) -> list[Fragmento]:
                 clave, etiqueta = tr.unidad(_ordinal(t.group(1)))
         buffer.append(linea.replace("**", ""))
     vaciar()
+    _fechar(salida, tr.fechas)
     return _claves_unicas([f for f in salida if len(f.texto) > 20])
 
 
@@ -375,7 +462,8 @@ def trocear_texto(texto: str) -> list[Fragmento]:
 
     def vaciar() -> None:
         nonlocal buffer
-        _emitir(salida, clave, etiqueta, ruta_actual(), "\n".join(buffer))
+        bloque = tr.bloque if en_transitorios else 0
+        _emitir(salida, clave, etiqueta, ruta_actual(), "\n".join(buffer), bloque)
         buffer = []
 
     for i, linea in enumerate(lineas):
@@ -468,6 +556,7 @@ def trocear_texto(texto: str) -> list[Fragmento]:
                 etiqueta = f"Disposición {clave}"
         buffer.append(linea)
     vaciar()
+    _fechar(salida, tr.fechas)
     return _sin_indices(salida)
 
 

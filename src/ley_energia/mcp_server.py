@@ -78,7 +78,9 @@ def buscar(
         emisor: por ejemplo "Comisión Nacional de Energía" o "CNE".
         incluir_abrogados: incluye normas abrogadas (por omisión sólo vigentes, salvo que la
             consulta nombre una abrogada).
-        fecha: AAAA-MM-DD; devuelve sólo lo que estaba en vigor ese día (régimen temporal).
+        fecha: AAAA-MM-DD; devuelve sólo lo que estaba en vigor ese día (régimen temporal): deja
+            fuera las normas y los decretos de reforma posteriores. El texto de cada artículo es
+            el del corte: si la norma se reformó después de esa fecha, su redacción pudo cambiar.
     """
     try:
         filtros = Filtros(

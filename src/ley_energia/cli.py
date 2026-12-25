@@ -13,7 +13,10 @@ from .config import AVISO_LEGAL, RUTA_INDICE
 
 
 def _buscador() -> Buscador:
-    return Buscador(indice.abrir())
+    try:
+        return Buscador(indice.abrir())
+    except FileNotFoundError as e:
+        raise click.ClickException(str(e)) from e
 
 
 @click.group(context_settings={"help_option_names": ["-h", "--help"]})

@@ -199,7 +199,21 @@ class Buscador:
 
     # ------------------------------------------------------------------ señales
 
-    def _lexica(self, consulta: str, permitidos: set[str], limite: int) -> list[int]:
+    @cached_property
+    def _con_fecha(self) -> dict[int, str]:
+        """Fragmentos de decretos de reforma, sentencias y anexos, y desde cuándo rigen."""
+        filas = self.con.execute("SELECT id, desde FROM fragmentos WHERE desde IS NOT NULL")
+        return {r["id"]: r["desde"] for r in filas}
+
+    def _posteriores(self, fecha: str | None) -> set[int]:
+        """Lo que se agregó a una norma después de `fecha`: la norma ya regía; eso, todavía no."""
+        if not fecha:
+            return set()
+        return {fid for fid, desde in self._con_fecha.items() if desde > fecha}
+
+    def _lexica(
+        self, consulta: str, permitidos: set[str], limite: int, fecha: str | None = None
+    ) -> list[int]:
         raices = list(dict.fromkeys(texto.raices(consulta)))
         frases = [texto.texto_indexable(f) for f in texto.expandir(consulta)]
         terminos = [f'"{r}"' for r in raices] + [f'"{f}"' for f in frases if f]
@@ -212,8 +226,9 @@ class Buscador:
         filas = self.con.execute(
             "SELECT f.id FROM fts JOIN fragmentos f ON f.id = fts.rowid "
             f"WHERE fts MATCH ? AND f.doc_id IN ({marcas}) "
+            "AND (? IS NULL OR f.desde IS NULL OR f.desde <= ?) "
             "ORDER BY bm25(fts, 1.0, 0.6) LIMIT ?",
-            (expresion, *sorted(permitidos), limite),
+            (expresion, *sorted(permitidos), fecha, fecha, limite),
         ).fetchall()
         return [r["id"] for r in filas]
 
@@ -228,7 +243,13 @@ class Buscador:
         ids = np.array([r["id"] for r in filas], dtype=np.int64)
         return matriz, ids, [r["doc_id"] for r in filas]
 
-    def _vectorial(self, consulta: str, permitidos: set[str], limite: int) -> list[int]:
+    def _vectorial(
+        self,
+        consulta: str,
+        permitidos: set[str],
+        limite: int,
+        posteriores: set[int] | None = None,
+    ) -> list[int]:
         matriz, ids, doc_ids = self._matriz
         if matriz.size == 0:
             return []
@@ -237,19 +258,30 @@ class Buscador:
         q = vectorizar([consulta])[0]
         sims = matriz @ q
         mascara = np.array([d in permitidos for d in doc_ids])
+        if posteriores:
+            mascara &= ~np.isin(ids, list(posteriores))
         sims = np.where(mascara, sims, -2.0)
         mejores = np.argsort(-sims)[:limite]
         return [int(ids[i]) for i in mejores if sims[i] > -2.0]
 
     def _por_articulo(
-        self, claves: list[str], docs: list[str], permitidos: set[str], orden_base: list[int]
+        self,
+        claves: list[str],
+        docs: list[str],
+        permitidos: set[str],
+        orden_base: list[int],
+        posteriores: set[int],
     ) -> list[int]:
         marcas = ",".join("?" * len(claves))
         filas = self.con.execute(
             f"SELECT id, doc_id FROM fragmentos WHERE clave IN ({marcas}) ORDER BY doc_id, orden",
             claves,
         ).fetchall()
-        candidatos = [(r["id"], r["doc_id"]) for r in filas if r["doc_id"] in permitidos]
+        candidatos = [
+            (r["id"], r["doc_id"])
+            for r in filas
+            if r["doc_id"] in permitidos and r["id"] not in posteriores
+        ]
         if docs:
             candidatos = [c for c in candidatos if c[1] in docs]
         posicion = {fid: i for i, fid in enumerate(orden_base)}
@@ -258,7 +290,12 @@ class Buscador:
         return [c[0] for c in candidatos]
 
     def _por_documento(
-        self, docs: list[str], permitidos: set[str], orden_base: list[int], limite: int
+        self,
+        docs: list[str],
+        permitidos: set[str],
+        orden_base: list[int],
+        limite: int,
+        posteriores: set[int],
     ) -> list[int]:
         docs = [d for d in docs if d in permitidos]
         if not docs:
@@ -270,7 +307,8 @@ class Buscador:
                 f"SELECT id FROM fragmentos WHERE doc_id IN ({marcas}) ORDER BY orden LIMIT ?",
                 (*docs, limite),
             ).fetchall()
-            ranking += [r["id"] for r in extra if r["id"] not in ranking]
+            vistos = posteriores.union(ranking)
+            ranking += [r["id"] for r in extra if r["id"] not in vistos]
         return ranking[:limite]
 
     @cached_property
@@ -300,16 +338,23 @@ class Buscador:
             return []
         claves = texto.detectar_articulos(consulta)
         limite = max(100, k * 10)
+        posteriores = self._posteriores(filtros.fecha)
 
-        senales: dict[str, list[int]] = {"lexica": self._lexica(consulta, permitidos, limite)}
+        senales: dict[str, list[int]] = {
+            "lexica": self._lexica(consulta, permitidos, limite, filtros.fecha)
+        }
         if vectores:
-            senales["vectorial"] = self._vectorial(consulta, permitidos, limite)
+            senales["vectorial"] = self._vectorial(consulta, permitidos, limite, posteriores)
         base = _fusionar({n: s for n, s in senales.items()}, PESOS)
         orden_base = [fid for fid, _ in base]
         if claves:
-            senales["articulo"] = self._por_articulo(claves, nombrados, permitidos, orden_base)
+            senales["articulo"] = self._por_articulo(
+                claves, nombrados, permitidos, orden_base, posteriores
+            )
         if nombrados:
-            senales["documento"] = self._por_documento(nombrados, permitidos, orden_base, limite)
+            senales["documento"] = self._por_documento(
+                nombrados, permitidos, orden_base, limite, posteriores
+            )
 
         fusion = _fusionar(senales, PESOS)[:k]
         return [self._resultado(fid, puntaje, senales) for fid, puntaje in fusion]

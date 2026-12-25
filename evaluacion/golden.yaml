@@ -183,6 +183,8 @@ casos:
     filtros: {fecha: "2020-01-01"}
     esperado: [{doc: lie}]
     ausentes: [lse, reg-lse, dacg-cne-permisos-generacion]
+    # La reforma de 2021 a la LIE todavía no existía.
+    ausentes_clave: [{doc: lie, clave: "transitorio cuarto (dof 2021-03-09)"}]
     primero: true
 
   - id: vigencia-lse-no-existia-2020
@@ -190,6 +192,8 @@ casos:
     filtros: {fecha: "2020-01-01"}
     esperado: [{doc: lie}]
     ausentes: [lse]
+    ausentes_clave: [{doc: lie, clave: "transitorio noveno (dof 2025-03-18)"}]
+    k: 10
 
   - id: vigencia-almacenamiento-2025
     consulta: "integración de sistemas de almacenamiento de energía eléctrica"

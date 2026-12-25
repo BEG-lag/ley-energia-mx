@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+- Date filter: a search as of a given day no longer returns transitory articles, annexes or rulings
+  that later decrees added to a law already in force (for example, the 2021 and 2025 decrees when
+  asking about 2020). Each of those fragments now carries the date it took effect (`desde`), read
+  from its DOF publication line and first transitory article. Fixed in both engines.
+- Three transitory articles of the Hydrocarbons Law were cited with the law's own DOF date
+  (11-08-2014) instead of their decree's (19-05-2021).
+- The index schema changed: run `uv run ley-energia indexar` after updating. An index built by an
+  earlier version is rejected with that instruction.
+
 ## 1.0.0 (2026-11-25)
 
 Public version, rebuilt from scratch. See [audits/2026-11-auditoria.md](audits/2026-11-auditoria.md)

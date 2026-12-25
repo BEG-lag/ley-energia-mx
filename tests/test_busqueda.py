@@ -1,3 +1,8 @@
+import re
+import sqlite3
+from pathlib import Path
+
+from ley_energia import indice
 from ley_energia.busqueda import Buscador, Filtros
 
 
@@ -93,3 +98,57 @@ def test_transitorios_con_cita_unica(buscador: Buscador) -> None:
     ):
         unidades.setdefault((doc_id, clave), set()).add(etiqueta.split(" (parte")[0])
     assert [k for k, v in unidades.items() if len(v) > 1] == []
+
+
+def test_fecha_no_devuelve_decretos_posteriores(buscador: Buscador) -> None:
+    """La LIE regía en 2020, pero no los transitorios de sus reformas de 2021 y 2025."""
+    consultas = ["autoabastecimiento", "Ley del Sector Eléctrico", "transitorio cuarto LIE"]
+    for consulta in consultas:
+        r = buscador.buscar(consulta, k=20, filtros=Filtros(fecha="2020-01-01"))
+        assert r and any(x.doc["id"] == "lie" for x in r), consulta
+        tardios = [x.cita for x in r if "2021" in x.etiqueta or "2025" in x.etiqueta]
+        assert tardios == [], consulta
+        assert not any("Empresa Pública del Estado" in x.etiqueta for x in r), consulta
+
+
+def test_reforma_aparece_desde_que_entra_en_vigor(buscador: Buscador) -> None:
+    def esta(fecha: str) -> bool:
+        r = buscador.buscar("transitorio cuarto LIE", k=20, filtros=Filtros(fecha=fecha))
+        s = buscador.buscar("autoabastecimiento LIE", k=20, filtros=Filtros(fecha=fecha))
+        return any(x.clave == "transitorio cuarto (dof 2021-03-09)" for x in r + s)
+
+    assert not esta("2021-03-09")  # publicado ese día; entró en vigor al siguiente
+    assert esta("2021-03-10")
+
+
+def test_sin_fecha_las_reformas_siguen_apareciendo(buscador: Buscador) -> None:
+    r = buscador.buscar("autoabastecimiento LIE", k=20)
+    assert any("2021" in x.etiqueta for x in r)
+
+
+def test_todo_decreto_posterior_tiene_fecha_coherente(buscador: Buscador) -> None:
+    """Ningún fragmento de un decreto de reforma se queda sin fecha ni la tiene anterior al DOF."""
+    filas = buscador.con.execute(
+        "SELECT f.doc_id, f.clave, f.etiqueta, f.desde, d.fecha_pub FROM fragmentos f "
+        "JOIN documentos d ON d.id = f.doc_id"
+    ).fetchall()
+    assert sum(1 for r in filas if r["desde"]) > 300
+    for r in filas:
+        dof = re.search(r"\(dof (\d{4}-\d{2}-\d{2})\)", r["clave"] or "")
+        if dof:
+            assert r["desde"] and r["desde"] >= dof.group(1) > r["fecha_pub"], tuple(r)
+        if r["desde"]:
+            assert r["desde"] > r["fecha_pub"], tuple(r)
+        elif r["clave"] is None:
+            assert not r["etiqueta"].startswith(("DECRETO por", "SENTENCIA")), tuple(r)
+
+
+def test_indice_de_otra_version_pide_reindexar(tmp_path: Path) -> None:
+    viejo = tmp_path / "viejo.sqlite"
+    con = sqlite3.connect(viejo)
+    con.execute("CREATE TABLE meta (clave TEXT PRIMARY KEY, valor TEXT NOT NULL)")
+    con.execute("INSERT INTO meta VALUES ('version', '1')")
+    con.commit()
+    con.close()
+    with pytest.raises(FileNotFoundError, match="indexar"):
+        indice.abrir(viejo)
