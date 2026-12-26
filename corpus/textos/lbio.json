@@ -1,8 +1,8 @@
 {
  "id": "lbio",
  "origen": "https://raw.githubusercontent.com/BEG-lag/leyes-mx/main/leyes/lbio.md",
- "sha256": "0318f8f04f68c6a8e59b34ffd0b4eadafe3fd1ac053f748ee53d68dca8a938f8",
- "extraido": "2026-11-25",
+ "sha256": "32b68b57307ae7fb1297e5abbb7170529fc2635b679469d6074ffb1d95efc287",
+ "extraido": "2026-12-21",
  "fragmentos": [
   {
    "orden": 0,
@@ -286,7 +286,7 @@
    "clave": "25",
    "etiqueta": "Artículo 25",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Para la realización de las actividades descritas en este artículo, se requiere de permiso conforme a lo siguiente:\n\nI. Para la producción de Biomasa para la Producción de Biocombustibles provenientes de la caña de azúcar o de sorgo; los cuales se deben otorgar solamente cuando existan inventarios excedentes de producción interna para satisfacer el consumo nacional, el cual debe ser expedido por la SADER, y\n\nII. Para la Producción, importación, exportación, Almacenamiento, Transporte, Comercialización, Distribución y Expendio al Público de Biocombustibles; los cuales deben ser expedidos por la SENER.\n\nLa SENER, en el ámbito de sus atribuciones, puede autorizar la Producción de Biocombustibles para las actividades de investigación científica, tecnológica o cualquier otra prevista en el Reglamento de la presente Ley.\n\nEl otorgamiento de permisos por parte de la SADER y de la SENER se debe regir por lo previsto en la presente Ley, su Reglamento y las disposiciones administrativas que resulten aplicables.\n\nLa SENER debe establecer en el Reglamento y demás disposiciones correspondientes, los medios de trazabilidad para las actividades relacionadas con la Producción, importación, exportación, Almacenamiento, Transporte, Comercialización, Distribución y Expendio al Público de Biocombustibles hasta su uso final."
@@ -296,7 +296,7 @@
    "clave": "26",
    "etiqueta": "Artículo 26",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Los Biocombustibles para aeronaves no pueden ser expendidos directamente al público.\n\nLas personas que obtengan el permiso correspondiente expedido por la SENER están facultadas para realizar la actividad de Distribución de Biocombustibles para aeronaves en aeródromos a las siguientes personas usuarias:\n\nI. Transportistas aéreos;\n\nII. Operadores aéreos, y\n\nIII. Terceros para actividades distintas de las aeronáuticas.\n\nEn el caso de la fracción III del presente artículo, dichos terceros deben contar previamente con la opinión favorable de la Secretaría de Infraestructura, Comunicaciones y Transportes.\n\nLa SENER debe emitir las disposiciones generales aplicables para el otorgamiento de los permisos previstos en el presente artículo."
@@ -306,7 +306,7 @@
    "clave": "27",
    "etiqueta": "Artículo 27",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Los Biocombustibles deben transportarse, almacenarse, distribuirse, comercializarse, expenderse y suministrarse sin alteración, de conformidad con lo que establece esta Ley y demás disposiciones aplicables.\n\nPara efectos de la presente Ley, se considera que los Biocombustibles han sido alterados cuando se modifique su composición respecto de las especificaciones establecidas en las disposiciones aplicables."
@@ -316,7 +316,7 @@
    "clave": "28",
    "etiqueta": "Artículo 28",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Las especificaciones de calidad de los Biocombustibles son establecidas en las Normas Oficiales Mexicanas o Lineamientos que al efecto expida la SENER. Las especificaciones de calidad deben corresponder con los usos comerciales, nacionales e internacionales, en cada etapa de la cadena de valor."
@@ -326,7 +326,7 @@
    "clave": "29",
    "etiqueta": "Artículo 29",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Los métodos de prueba, muestreo y verificación aplicables a las características cualitativas, así como al volumen en el Transporte, Almacenamiento, Comercialización, Distribución y, en su caso, el Expendio al Público de Biocombustibles se deben establecer en las Normas Oficiales Mexicanas o Lineamientos que para tal efecto expidan la SENER y la Secretaría de Economía, en el ámbito de su competencia."
@@ -336,7 +336,7 @@
    "clave": "30",
    "etiqueta": "Artículo 30",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Las personas interesadas en obtener los permisos y autorizaciones a que se refiere el artículo 25, deben presentar su solicitud ante la autoridad competente, utilizando los formatos que para tal efecto señalen las propias autoridades correspondientes.\n\nLos formatos de solicitudes deben contener, cuando menos, los siguientes datos:\n\nI. Nombre, denominación o razón social y domicilio de la persona solicitante;\n\nII. Tipo de permiso que es de su interés obtener;\n\nIII. En su caso, ubicación y descripción de las instalaciones, equipos y procesos con los que se pretendan desarrollar las actividades objeto del permiso, y\n\nIV. Los demás que, de acuerdo con el objeto del permiso, se señalen en el Reglamento y las disposiciones administrativas que resulten aplicables."
@@ -346,7 +346,7 @@
    "clave": "31",
    "etiqueta": "Artículo 31",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Las personas titulares de los permisos y autorizaciones otorgados por la SENER deben llevar una Bitácora, utilizando los formatos que para tal efecto señale la propia SENER, en la que registren, cuando menos, los volúmenes, fechas y transacciones sobre la Producción, importación, exportación, Almacenamiento, Transporte, Comercialización, Distribución y Expendio al Público de Biocombustibles que hayan realizado, y entregarla a la SENER con la periodicidad que esta determine."
@@ -356,7 +356,7 @@
    "clave": "32",
    "etiqueta": "Artículo 32",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Los permisos y autorizaciones a que se refiere el presente Capítulo se otorgan, modifican, actualizan, suspenden, revocan y extinguen con base en el Reglamento de esta Ley y, en su caso, los lineamientos específicos emitidos por las autoridades competentes, los cuales al menos deben señalar:\n\nI. Los términos y condiciones para el otorgamiento, modificación, cesión, actualización, suspensión, revocación y extinción de los permisos y autorizaciones;\n\nII. El contenido y los requisitos de los avisos de inicio de operaciones correspondientes a los permisos, así como la documentación que se debe anexar;\n\nIII. El contenido de las Bitácoras, así como los procedimientos para su revisión;\n\nIV. La obligación de entrega de la información suficiente y adecuada por parte de las personas permisionarias para fines de regulación y estadísticos, y\n\nV. La vigencia de los permisos y autorizaciones, el procedimiento y los requisitos para su prórroga, actualización o cesión."
@@ -366,7 +366,7 @@
    "clave": "33",
    "etiqueta": "Artículo 33",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "La cesión de los permisos y autorizaciones o la realización de las actividades reguladas al amparo de este, sólo puede realizarse previa autorización de la SADER o de la SENER, según corresponda, siempre que los permisos se encuentren vigentes y que la persona cedente haya cumplido con todas sus obligaciones, así como que la persona cesionaria reúna los requisitos para ser permisionaria y cumpla en sus términos las obligaciones previstas en dichos permisos.\n\nCualquier cesión que se realice sin apegarse a lo establecido en este artículo es nula de pleno derecho."
@@ -376,7 +376,7 @@
    "clave": "34",
    "etiqueta": "Artículo 34",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "La autoridad competente puede dar por extintos los permisos y autorizaciones por cualquiera de las causas siguientes:\n\nI. Vencimiento de la vigencia originalmente prevista en el permiso o de la prórroga otorgada;\n\nII. Renuncia expresa de la persona permisionaria, siempre que no se afecten derechos de terceras personas;\n\nIII. Caducidad;\n\nIV. Revocación;\n\nV. Desaparición del objeto o de la finalidad del permiso;\n\nVI. Disolución, liquidación o quiebra de la persona moral permisionaria;\n\nVII. Resolución judicial o mandamiento firme de autoridad competente, y\n\nVIII. Las demás causas previstas en el permiso respectivo.\n\nLa terminación, extinción del permiso o autorización no exime a su titular de las responsabilidades contraídas durante su vigencia con las autoridades competentes y con terceras personas."
@@ -386,7 +386,7 @@
    "clave": "35",
    "etiqueta": "Artículo 35",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "Los permisos y autorizaciones caducan si sus titulares:\n\nI. No ejercen los derechos conferidos en el título del permiso de acuerdo con lo siguiente:\n\na) En el plazo que para tal efecto se establezca en el permiso o autorización, o\n\nb) A falta de plazo, por un periodo consecutivo de trescientos sesenta y cinco días naturales, y\n\nII. Se ubican en los demás supuestos de caducidad previstos en el permiso o autorización respectiva."
@@ -396,7 +396,7 @@
    "clave": "36",
    "etiqueta": "Artículo 36",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo I · De los Permisos y Autorizaciones"
    ],
    "texto": "La SADER y la SENER pueden, en el ámbito de sus competencias, revocar los permisos expedidos y autorizaciones por cualquiera de las causas siguientes:\n\nI. Incumplir sin causa justificada y sin autorización de la SADER y la SENER, según corresponda, con el objeto, obligaciones, condiciones del permiso o autorización;\n\nII. Actualizar o modificar la información presentada originalmente en la solicitud del permiso sin autorización de la SADER y la SENER;\n\nIII. Realizar prácticas indebidamente discriminatorias en perjuicio de las personas usuarias;\n\nIV. No respetar la regulación en materia de precios y tarifas, incluida la correspondiente en materia de contabilidad regulatoria, así como los términos y condiciones que, en su caso, llegue a fijar la autoridad competente o, en su caso, las disposiciones que los regulan;\n\nV. Ceder o gravar los permisos, los derechos en ellos conferidos, o los bienes utilizados para su ejecución, sin la autorización de la SADER y la SENER, según corresponda;\n\nVI. No otorgar o no mantener en vigor las garantías o los seguros correspondientes incluyendo aquéllos necesarios para cubrir daños a terceras personas, conforme a la regulación que para el efecto se emita;\n\nVII. No cumplir con las Normas Oficiales Mexicanas;\n\nVIII. Incumplir de forma continua el pago de contribuciones y aprovechamientos por los servicios de supervisión de los permisos.\n\nPara efectos de esta fracción se considera que el incumplimiento es continuo cuando la persona permisionaria omita el pago por más de un ejercicio fiscal;\n\nIX. No acatar las resoluciones que, en el ámbito de su competencia, expida la dependencia encargada de formular y conducir las políticas generales de industria, comercio exterior, interior, abasto y precios del país;\n\nX. Cuando se ponga en riesgo la seguridad alimentaria del país;\n\nXI. Realizar actividades de importación, exportación, Transporte, Comercialización, Almacenamiento, Distribución o Expendio al Público de Biocombustibles, que se compruebe no hayan sido producidos o adquiridos de forma lícita y que haya sido determinado por resolución firme de autoridad competente, y\n\nXII. Las demás previstas en el permiso o autorización respectiva."
@@ -406,7 +406,7 @@
    "clave": "37",
    "etiqueta": "Artículo 37",
    "ruta": [
-    "TÍTULO · CUARTO · De las Actividades Reguladas para Biocombustibles",
+    "TÍTULO CUARTO · De las Actividades Reguladas para Biocombustibles",
     "Capítulo II · Del Registro de Permisos de Biocombustibles"
    ],
    "texto": "La SENER debe integrar, organizar y actualizar el Registro de permisos y autorizaciones de Biocombustibles, en el cual, cuando menos se inscriben:\n\nI. Los permisos para la Producción, importación, exportación, Almacenamiento, Transporte, Comercialización, Distribución y Expendio al Público de Biocombustibles;\n\nII. Los avisos de inicio de operaciones de los permisos y, en su caso, las autorizaciones respectivas;\n\nIII. Las autorizaciones de los avisos para la Producción de Biocombustibles, y\n\nIV. El grado de contenido nacional en los Biocombustibles comercializados o expendidos en el país.\n\nEl Reglamento especificará la información que deberá constar en el Registro y la información generada en dicho registro debe incorporarse al Subsistema."

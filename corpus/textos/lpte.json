@@ -1,8 +1,8 @@
 {
  "id": "lpte",
  "origen": "https://raw.githubusercontent.com/BEG-lag/leyes-mx/main/leyes/lpte.md",
- "sha256": "257949d73676e77e6548b980ac470f8133e1ad71e30880487dd3d0aa15283df4",
- "extraido": "2026-11-25",
+ "sha256": "fff17ffdbf583393f5cad99128da648b60de22cb1e3fd2eabaf17f912f0d4f39",
+ "extraido": "2026-12-21",
  "fragmentos": [
   {
    "orden": 0,
@@ -921,7 +921,7 @@
    "clave": "87",
    "etiqueta": "Artículo 87",
    "ruta": [
-    "TÍTULO · CUARTO · De la Transparencia y Acceso a la Información"
+    "TÍTULO CUARTO · De la Transparencia y Acceso a la Información"
    ],
    "texto": "La Secretaría, con apoyo del Instituto Nacional de Electricidad y Energías Limpias, debe elaborar y desarrollar una página de Internet que incluya los reportes y documentos requeridos en la presente Ley."
   },
@@ -930,7 +930,7 @@
    "clave": "88",
    "etiqueta": "Artículo 88",
    "ruta": [
-    "TÍTULO · CUARTO · De la Transparencia y Acceso a la Información"
+    "TÍTULO CUARTO · De la Transparencia y Acceso a la Información"
    ],
    "texto": "Los recursos federales que se transfieran a las Entidades Federativas, municipios y particulares, a través de los convenios de coordinación o de proyectos aprobados por los fondos, se sujetan a las disposiciones federales en materia de transparencia y evaluación de los recursos públicos."
   },
